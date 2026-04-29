@@ -64,14 +64,9 @@ npm run dev
 npm run server
 ```
 
-## 📦 部署
+## 📦 DEMO访问地址
 
-本项目支持在 Vercel 上一键部署。
-
-1. 将代码推送至 GitHub。
-2. 在 Vercel 中导入该仓库。
-3. 在 Vercel 项目设置中添加对应的环境变量。
-4. 点击 Deploy 即可。
+[https://cinepro-ashy.vercel.app](https://cinepro-ashy.vercel.app)
 
 ## 📄 开源协议
 
